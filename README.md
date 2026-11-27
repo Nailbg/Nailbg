@@ -17,7 +17,7 @@ Currently Team Lead and Tech Lead at Vega IT, where I lead development of a live
 ## Skills
 
 - **Frontend:** React, TypeScript, Next.js, Angular, Tailwind CSS
-- **Mobile:** Flutter, React Native
+- **Mobile:** React Native
 - **Backend and delivery:** Node.js, PostgreSQL, Supabase, GitHub Actions, AWS
 - **Design:** Figma, UI/UX
 - **Platforms:** Mendix, Camunda, WordPress
