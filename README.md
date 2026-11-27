@@ -9,6 +9,7 @@ Currently Team Lead and Tech Lead at Vega IT, where I lead development of a live
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [TAJBank Open Banking Portal](https://github.com/Nailbg/TAJ-Open-Banking) | Design case study for a banking portal built on a reusable frontend template | Figma, React, Next.js |
+| [Hajj Savings Scheme](https://github.com/Nailbg/Hajj-Savings-Scheme) | Product case study: a live savings product with pilgrim and commission portals | React, Next.js |
 | [Camunda Tasklist](https://github.com/Nailbg/Camunda-Tasklist) | Custom frontend for a Camunda workflow engine: tasks, dynamic forms, file uploads | React, Vite, Node.js, S3 |
 | [Nytech Social Content Generator](https://github.com/Nailbg/NytechSocialContentGenerator) | AI tool that writes on-brand social captions and images | Python, Streamlit, Gemini |
 | [AthMeet](https://github.com/Nailbg/AthMeet) | Social app for athletes with a matchmaking feature (BSc thesis) | React Native, TypeScript, AWS Amplify, GraphQL |
