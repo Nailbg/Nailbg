@@ -26,4 +26,4 @@ Certifications: Microsoft DevOps Engineer Expert (AZ-400), Mendix Intermediate D
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/na-il-garba) · [Portfolio](https://ngarba.com/portfolio)
+[LinkedIn](https://www.linkedin.com/in/na-il-garba)
